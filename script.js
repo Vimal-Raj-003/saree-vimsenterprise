@@ -454,6 +454,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 8. Live Video Call Booking
   document.getElementById('openVideoBookingBtn')?.addEventListener('click', () => {
     document.getElementById('showroomSection')?.scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => document.getElementById('bkName')?.focus(), 550);
   });
 
   document.getElementById('videoBookingForm')?.addEventListener('submit', async (e) => {
